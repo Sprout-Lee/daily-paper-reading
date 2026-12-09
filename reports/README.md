@@ -2,15 +2,16 @@
 
 按月份倒序归档，越新的月份越靠上。
 
-共 11 个月，198 份日报。
+共 11 个月，199 份日报。
 
 - [完整论文归档](All_Papers_Archive.html)
 
 ## 2026-12
 
 - 目录: [2026-12/](2026-12/)
-- 日报数量: 6
+- 日报数量: 7
 
+- 2026-12-09: [Markdown](2026-12/Arxiv_Report_2026-12-09.md) / [HTML](2026-12/Arxiv_Report_2026-12-09.html)
 - 2026-12-08: [Markdown](2026-12/Arxiv_Report_2026-12-08.md) / [HTML](2026-12/Arxiv_Report_2026-12-08.html)
 - 2026-12-07: [Markdown](2026-12/Arxiv_Report_2026-12-07.md) / [HTML](2026-12/Arxiv_Report_2026-12-07.html)
 - 2026-12-04: [Markdown](2026-12/Arxiv_Report_2026-12-04.md) / [HTML](2026-12/Arxiv_Report_2026-12-04.html)
